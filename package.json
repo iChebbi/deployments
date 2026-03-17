@@ -1,6 +1,6 @@
 {
   "name": "@ichebbi/deployments",
-  "version": "1.5.0",
+  "version": "1.6",
   "private": true,
   "description": "GitHub Action for working painlessly with deployment statuses",
   "main": "dist/index.js",
